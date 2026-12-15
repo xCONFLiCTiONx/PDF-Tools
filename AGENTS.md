@@ -1,5 +1,5 @@
-# Global Gemini Instructions
+﻿# Global Gemini Instructions
 
 Load and follow my complete private global instructions:
 
-@C:/Users/Michael/.gemini/GEMINI.md
+@%USERPROFILE%/.gemini/GEMINI.md
